@@ -1,0 +1,17 @@
+{
+  "contatos": [
+    {
+      "id": "1",
+      "name": "Maria Silva 1212",
+      "email": "maria@example.com",
+      "phone": "+55 11 99999-0000"
+    },
+    {
+      "id": "2",
+      "name": "João Souza",
+      "email": "joao@example.com",
+      "phone": "+55 85 98888-1111"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
