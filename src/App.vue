@@ -1,7 +1,7 @@
 <script setup>
-import HelloWorld from './components/HelloWorld.vue'
+import ListaContatos from './components/ListaContatos.vue'
 </script>
 
 <template>
-  <HelloWorld />
+  <ListaContatos />
 </template>
