@@ -173,6 +173,7 @@ h1 {
   gap: 12px;
   max-width: 400px;
   margin: 0 auto 20px;
+  padding: 25px;
 }
 
 .campo {
